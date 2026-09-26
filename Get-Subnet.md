@@ -84,7 +84,8 @@ Accept wildcard characters: False
 ```
 
 ### -Force
-Use to force the return of all host IP addresses regardless of the subnet size (skipped by default for subnets larger than /16).
+Use to force the return of the full list of host IP addresses regardless of the subnet size (skipped by default for subnets larger than /16).
+HostAddressCount is always calculated and returned, regardless of subnet size or whether -Force is used.
 
 ```yaml
 Type: SwitchParameter
